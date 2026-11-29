@@ -89,7 +89,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 👤 Author
 
 **Erdem Canruh**
--   GitHub: [@Erto58](https://github.com/Erto58)
+-   GitHub: [@Erdem0758](https://github.com/Erdem0758)
 
 ---
 *Built with ❤️ for students, by students.*
